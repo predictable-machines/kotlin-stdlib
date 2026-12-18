@@ -1,0 +1,30 @@
+{"version": 1,
+ "rows":
+ [{"key":
+   "kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/List.kt|ListKt.removeDuplicateEmptyLines|il1.null-dereference",
+   "id": "ANL-0001"},
+  {"key":
+   "kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/Strings.kt|StringsKt.endWithNewLine|il1.null-dereference",
+   "id": "ANL-0002"},
+  {"key":
+   "kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/tree/LevelOrderTreeIterator.kt|LevelOrderTreeIterator.next|il1.empty-sequence",
+   "id": "ANL-0003"},
+  {"key":
+   "kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/tree/PostOrderTreeIterator.kt|PostOrderTreeIterator.next|il1.empty-sequence",
+   "id": "ANL-0004"},
+  {"key":
+   "kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/tree/TreeNode.kt|TreeNode.child|il1.null-dereference",
+   "id": "ANL-0005"},
+  {"key":
+   "kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/tree/TreeNode.kt|TreeNode.path|il1.null-dereference",
+   "id": "ANL-0006"},
+  {"key":
+   "kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/tree/TreeNode.kt|TreeNode.path|il2.domain-guard",
+   "id": "ANL-0007"},
+  {"key":
+   "kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/tree/TreeNode.kt|TreeNode.removeChild|il1.null-dereference",
+   "id": "ANL-0008"},
+  {"key":
+   "kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/tree/TreeNode.kt|TreeNode.<get-depth>|il1.null-dereference",
+   "id": "ANL-0009"}],
+ "next": 10}

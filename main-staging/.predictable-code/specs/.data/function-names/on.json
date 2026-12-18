@@ -1,1 +1,1 @@
-[{"fqn":"Code.com.javiersc.kotlin.stdlib.Either.onLeft","label":"Either.onLeft","module":""},{"fqn":"Code.com.javiersc.kotlin.stdlib.Either.onRight","label":"Either.onRight","module":""}]
+[{"fqn":"Code.com.javiersc.kotlin.stdlib.Either.onLeft","label":"Either.onLeft","module":"com.javiersc.kotlin.stdlib.Either"},{"fqn":"Code.com.javiersc.kotlin.stdlib.Either.onRight","label":"Either.onRight","module":"com.javiersc.kotlin.stdlib.Either"}]

@@ -1,1 +1,1 @@
-[{"fqn":"Code.com.javiersc.kotlin.stdlib.Either.getOrNull","label":"Either.getOrNull","module":""},{"fqn":"Code.com.javiersc.kotlin.stdlib.IterableKt.getIndex","label":"IterableKt.getIndex","module":""}]
+[{"fqn":"Code.com.javiersc.kotlin.stdlib.Either.getOrNull","label":"Either.getOrNull","module":"com.javiersc.kotlin.stdlib.Either"},{"fqn":"Code.com.javiersc.kotlin.stdlib.IterableKt.getIndex","label":"IterableKt.getIndex","module":""}]

@@ -1,0 +1,175 @@
+{"withoutAreas": [],
+ "version": 1,
+ "undescribed":
+ [{"specId": "SPEC-002",
+   "name": "build-logic/src/main/kotlin/ConventionPlugin.kt",
+   "key": "specs/build-logic/src/main/kotlin/ConventionPlugin.kt.spec.md"},
+  {"specId": "SPEC-001",
+   "name": "build-logic/src/main/kotlin/GenerateIgnoreClassesTask.kt",
+   "key":
+   "specs/build-logic/src/main/kotlin/GenerateIgnoreClassesTask.kt.spec.md"},
+  {"specId": "SPEC-003",
+   "name":
+   "kotlin-stdlib/android/unitTest/kotlin/com/javiersc/kotlin/stdlib/PlatformTest.android.kt",
+   "key":
+   "specs/kotlin-stdlib/android/unitTest/kotlin/com/javiersc/kotlin/stdlib/PlatformTest.android.kt.spec.md"},
+  {"specId": "SPEC-012",
+   "name":
+   "kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/AnsiColors.kt",
+   "key":
+   "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/AnsiColors.kt.spec.md"},
+  {"specId": "SPEC-013",
+   "name":
+   "kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/Boolean.kt",
+   "key":
+   "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/Boolean.kt.spec.md"},
+  {"specId": "SPEC-014",
+   "name":
+   "kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/CharSequence.kt",
+   "key":
+   "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/CharSequence.kt.spec.md"},
+  {"specId": "SPEC-015",
+   "name":
+   "kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/Either.kt",
+   "key":
+   "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/Either.kt.spec.md"},
+  {"specId": "SPEC-016",
+   "name":
+   "kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/Identity.kt",
+   "key":
+   "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/Identity.kt.spec.md"},
+  {"specId": "SPEC-005",
+   "name":
+   "kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/Iterable.kt",
+   "key":
+   "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/Iterable.kt.spec.md"},
+  {"specId": "SPEC-007",
+   "name":
+   "kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/List.kt",
+   "key":
+   "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/List.kt.spec.md"},
+  {"specId": "SPEC-017",
+   "name":
+   "kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/Platform.kt",
+   "key":
+   "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/Platform.kt.spec.md"},
+  {"specId": "SPEC-008",
+   "name":
+   "kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/Strings.kt",
+   "key":
+   "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/Strings.kt.spec.md"},
+  {"specId": "SPEC-018",
+   "name":
+   "kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/StringsTransform.kt",
+   "key":
+   "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/StringsTransform.kt.spec.md"},
+  {"specId": "SPEC-019",
+   "name": "kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/T.kt",
+   "key":
+   "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/T.kt.spec.md"},
+  {"specId": "SPEC-020",
+   "name":
+   "kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/UseContextParameters.kt",
+   "key":
+   "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/UseContextParameters.kt.spec.md"},
+  {"specId": "SPEC-021",
+   "name":
+   "kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/graph/Graph.kt",
+   "key":
+   "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/graph/Graph.kt.spec.md"},
+  {"specId": "SPEC-009",
+   "name":
+   "kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/tree/LevelOrderTreeIterator.kt",
+   "key":
+   "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/tree/LevelOrderTreeIterator.kt.spec.md"},
+  {"specId": "SPEC-010",
+   "name":
+   "kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/tree/PostOrderTreeIterator.kt",
+   "key":
+   "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/tree/PostOrderTreeIterator.kt.spec.md"},
+  {"specId": "SPEC-022",
+   "name":
+   "kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/tree/PreOrderTreeIterator.kt",
+   "key":
+   "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/tree/PreOrderTreeIterator.kt.spec.md"},
+  {"specId": "SPEC-011",
+   "name":
+   "kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/tree/TreeNode.kt",
+   "key":
+   "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/tree/TreeNode.kt.spec.md"},
+  {"specId": "SPEC-006",
+   "name":
+   "kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/tree/TreeNodeIterators.kt",
+   "key":
+   "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/tree/TreeNodeIterators.kt.spec.md"},
+  {"specId": "SPEC-023",
+   "name":
+   "kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/validate/RulesScope.kt",
+   "key":
+   "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/validate/RulesScope.kt.spec.md"},
+  {"specId": "SPEC-024",
+   "name":
+   "kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/validate/Validator.kt",
+   "key":
+   "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/validate/Validator.kt.spec.md"},
+  {"specId": "SPEC-004",
+   "name": "kotlin-stdlib/jvm/main/kotlin/com/javiersc/kotlin/stdlib/Files.kt",
+   "key":
+   "specs/kotlin-stdlib/jvm/main/kotlin/com/javiersc/kotlin/stdlib/Files.kt.spec.md"},
+  {"specId": "SPEC-025",
+   "name":
+   "kotlin-stdlib/jvm/main/kotlin/com/javiersc/kotlin/stdlib/Platform.jvm.kt",
+   "key":
+   "specs/kotlin-stdlib/jvm/main/kotlin/com/javiersc/kotlin/stdlib/Platform.jvm.kt.spec.md"}],
+ "newlyUndescribed":
+ ["specs/build-logic/src/main/kotlin/ConventionPlugin.kt.spec.md",
+  "specs/build-logic/src/main/kotlin/GenerateIgnoreClassesTask.kt.spec.md",
+  "specs/kotlin-stdlib/android/unitTest/kotlin/com/javiersc/kotlin/stdlib/PlatformTest.android.kt.spec.md",
+  "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/AnsiColors.kt.spec.md",
+  "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/Boolean.kt.spec.md",
+  "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/CharSequence.kt.spec.md",
+  "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/Either.kt.spec.md",
+  "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/Identity.kt.spec.md",
+  "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/Iterable.kt.spec.md",
+  "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/List.kt.spec.md",
+  "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/Platform.kt.spec.md",
+  "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/Strings.kt.spec.md",
+  "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/StringsTransform.kt.spec.md",
+  "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/T.kt.spec.md",
+  "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/UseContextParameters.kt.spec.md",
+  "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/graph/Graph.kt.spec.md",
+  "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/tree/LevelOrderTreeIterator.kt.spec.md",
+  "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/tree/PostOrderTreeIterator.kt.spec.md",
+  "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/tree/PreOrderTreeIterator.kt.spec.md",
+  "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/tree/TreeNode.kt.spec.md",
+  "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/tree/TreeNodeIterators.kt.spec.md",
+  "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/validate/RulesScope.kt.spec.md",
+  "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/validate/Validator.kt.spec.md",
+  "specs/kotlin-stdlib/jvm/main/kotlin/com/javiersc/kotlin/stdlib/Files.kt.spec.md",
+  "specs/kotlin-stdlib/jvm/main/kotlin/com/javiersc/kotlin/stdlib/Platform.jvm.kt.spec.md"],
+ "lastSyncUndescribed":
+ ["specs/build-logic/src/main/kotlin/ConventionPlugin.kt.spec.md",
+  "specs/build-logic/src/main/kotlin/GenerateIgnoreClassesTask.kt.spec.md",
+  "specs/kotlin-stdlib/android/unitTest/kotlin/com/javiersc/kotlin/stdlib/PlatformTest.android.kt.spec.md",
+  "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/AnsiColors.kt.spec.md",
+  "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/Boolean.kt.spec.md",
+  "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/CharSequence.kt.spec.md",
+  "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/Either.kt.spec.md",
+  "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/Identity.kt.spec.md",
+  "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/Iterable.kt.spec.md",
+  "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/List.kt.spec.md",
+  "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/Platform.kt.spec.md",
+  "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/Strings.kt.spec.md",
+  "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/StringsTransform.kt.spec.md",
+  "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/T.kt.spec.md",
+  "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/UseContextParameters.kt.spec.md",
+  "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/graph/Graph.kt.spec.md",
+  "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/tree/LevelOrderTreeIterator.kt.spec.md",
+  "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/tree/PostOrderTreeIterator.kt.spec.md",
+  "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/tree/PreOrderTreeIterator.kt.spec.md",
+  "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/tree/TreeNode.kt.spec.md",
+  "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/tree/TreeNodeIterators.kt.spec.md",
+  "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/validate/RulesScope.kt.spec.md",
+  "specs/kotlin-stdlib/common/main/kotlin/com/javiersc/kotlin/stdlib/validate/Validator.kt.spec.md",
+  "specs/kotlin-stdlib/jvm/main/kotlin/com/javiersc/kotlin/stdlib/Files.kt.spec.md",
+  "specs/kotlin-stdlib/jvm/main/kotlin/com/javiersc/kotlin/stdlib/Platform.jvm.kt.spec.md"]}

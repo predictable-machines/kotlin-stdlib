@@ -1,1 +1,1 @@
-[{"calleePage":[],"callees":0,"callerPage":[],"callers":0,"danglingCalls":1,"fqn":"Code.com.javiersc.kotlin.stdlib.Either.map","isEntryPoint":false,"isolated":true,"module":"","reachable":true}]
+[{"calleePage":[],"callees":0,"callerPage":[],"callers":0,"danglingCalls":1,"fqn":"Code.com.javiersc.kotlin.stdlib.Either.map","isEntryPoint":false,"isolated":true,"module":"com.javiersc.kotlin.stdlib.Either","reachable":true}]

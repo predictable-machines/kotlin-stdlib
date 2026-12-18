@@ -1,0 +1,1 @@
+[{"calleePage":[],"callees":0,"callerPage":[{"callees":1,"callers":0,"danglingCalls":0,"fqn":"Code.com.javiersc.kotlin.stdlib.validate.ValidatorKt.validateWith","isEntryPoint":true,"module":"","reachable":true}],"callers":1,"danglingCalls":3,"fqn":"Code.com.javiersc.kotlin.stdlib.validate.Validator.validate","isEntryPoint":false,"isolated":false,"module":"","reachable":true}]
